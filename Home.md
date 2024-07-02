@@ -6,7 +6,7 @@ Here is my First page.
 --|--|--
 |col1 Text|col2 Text|col3 Text|
 
-![Image of Luffy](image.jpeg)
+![Image of Luffy](https://github.com/Nikkinero/Technical-Writing/blob/main/image.jpeg)
 
 ## Heading 2
 
