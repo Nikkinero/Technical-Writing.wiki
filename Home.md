@@ -17,6 +17,12 @@ Here is my First page.
 
 ## Table of content Demo & Youtube video Demo
 
+<div align = "left">
+<a href = "https://www.youtube.com/shorts/X1VxCMu5wk0">
+<img src="https://www.youtube.com/shorts/X1VxCMu5wk0/0.jpg" style="width:100;">
+</a>
+</div>
+
 ### This is a long title for link!
 
 Welcome to the Technical-Writing wiki!
