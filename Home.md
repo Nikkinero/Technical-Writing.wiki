@@ -6,8 +6,12 @@ Here is my First page.
 --|--|--
 |col1 Text|col2 Text|col3 Text|
 
+
+
 ## Heading 2
 
 ### Heading 3
 
 Welcome to the Technical-Writing wiki!
+
+[niktikhai@gmail.com](mailto:niktikhai@gamil.com)
