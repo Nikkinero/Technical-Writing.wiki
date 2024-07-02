@@ -1,4 +1,11 @@
-# Heading 1
+# Table of contents
+1. [My Topic](#columns--image-demo)
+2. [My Topic Title](#table-of-content-demo)
+3. [My topic subtitle](#this-is-a-long-title-for-link)
+
+
+
+# Columns & Image Demo
 
 Here is my First page.
 
@@ -8,9 +15,9 @@ Here is my First page.
 
 ![Image of Luffy](https://github.com/Nikkinero/Technical-Writing/blob/main/image.jpeg)
 
-## Heading 2
+## Table of content Demo
 
-### Heading 3
+### This is a long title for link!
 
 Welcome to the Technical-Writing wiki!
 
