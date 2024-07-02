@@ -1,7 +1,7 @@
 # Table of contents
-1. [My Topic](#columns--image-demo)
-2. [My Topic Title](#table-of-content-demo)
-3. [My topic subtitle](#this-is-a-long-title-for-link)
+1. [Columns & Image Demo](#columns--image-demo)
+2. [Table of content Demo & Youtube video Demo](#table-of-content-demo--youtube-video-demo)
+3. [This is a long title for link!](#this-is-a-long-title-for-link)
 
 
 
@@ -15,7 +15,7 @@ Here is my First page.
 
 ![Image of Luffy](https://github.com/Nikkinero/Technical-Writing/blob/main/image.jpeg)
 
-## Table of content Demo
+## Table of content Demo & Youtube video Demo
 
 ### This is a long title for link!
 
